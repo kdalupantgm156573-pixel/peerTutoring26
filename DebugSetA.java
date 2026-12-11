@@ -13,6 +13,7 @@ public class DebugSetA {
             System.out.println("4. Exit");
             System.out.print("Choose an option: ");
             int choice = scanner.nextInt();
+            
             System.out.println();
 
             if (choice == 1) {
@@ -33,14 +34,14 @@ public class DebugSetA {
     }
 
     static void gradeEvaluator(Scanner scanner) {
-        System.out.print("Enter grade: ")
+        System.out.println ("Enter grade:");
         int grade = scanner.nextInt();
 
         if (grade > 100 && grade < 0) {
             System.out.println("Invalid value.");
         } else if (grade > 95) {
             System.out.println("Your grade is an A.");
-        } else if (grade >= 90 {
+        } else if (grade >= 90) {
             System.out.println("Your grade is a B.");
         } else if (grade >= 85) {
             System.out.println("Your grade is a C.");
@@ -55,27 +56,27 @@ public class DebugSetA {
 
     static void numberSum(Scanner scanner) {
         System.out.print("Enter a positive number: ");
-        Int num = scanner.nextInt();
+        int num = scanner.nextInt();
         int sum = 0;
 
-        for (int i = 0; i < num; i++) {
+        for (int i = 0; i <=num; i++) {
             System.out.println(i);
-            sum = i;
+            sum = sum + i;
         }
 
-        Syste.out.println("Total sum: " + sum);
+        System.out.println("Total sum: " + sum);
     }
 
     static void evenOddChecker(Scanner scanner) {
         System.out.print("Enter limit: ");
         int limit = scanner.nextInt();
 
-        if (limit >= 0) {
+        if (limit < 0) {
             System.out.println("Invalid value.");
         } else {
             for (int i = 1; i <= limit; i++) {
-                if (i % 2 = 0) {
-                    System.out.println(i + " is Even.");
+                if (i % 2 == 0) {
+                   System.out.println(i + " is Even.");
                 } else {
                     System.out.println(i + " is Odd.");
                 }
